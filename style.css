@@ -1,553 +1,242 @@
-
-:root {
-    --primary: #F77D0A;
-    --secondary: #2B2E4A;
-    --light: #F4F5F8;
-    --dark: #1C1E32;
-    --text: #6B6A75;
-}
-
-* {
-    box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
     margin: 0;
-    font-family: 'Rubik', sans-serif;
-    color: var(--text);
-    line-height: 1.6;
+    font-family: "Rubik", sans-serif;
+    line-height: 1.5;
+    color: #8486A0;
 }
 
-h1, h2, h3, h4, h5, h6 {
-    font-family: 'Oswald', sans-serif;
-    text-transform: uppercase;
-    color: var(--dark);
-    margin: 0 0 .5rem;
+h1, h2, h3, h4 {
+    margin: 0 0 .5rem 0;
+    font-family: "Oswald", sans-serif;
+    line-height: 1.2;
+    color: #2B2E4A;
 }
+h1 { font-size: 2.5rem; text-transform: uppercase; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.75rem; text-transform: uppercase; }
+h4 { font-size: 1.5rem; text-transform: uppercase; }
 
-a {
-    text-decoration: none;
-    color: inherit;
-}
+p { margin: 0 0 1rem 0; }
+a { color: #F77D0A; text-decoration: none; }
+img { max-width: 100%; }
+ul { list-style: none; margin: 0; padding: 0; }
 
-img {
-    max-width: 100%;
-}
+.container { max-width: 1140px; margin: 0 auto; padding: 0 15px; }
 
-section {
-    padding: 60px 0;
-}
-
-.container {
-    max-width: 1140px;
-    margin: 0 auto;
-    padding: 0 15px;
-}
-
-/* ===== BUTONAT ===== */
+/* ===== Butona ===== */
 .btn {
     display: inline-block;
-    padding: 10px 24px;
-    background: var(--primary);
-    color: #fff;
+    padding: .5rem 1.5rem;
+    background: #F77D0A;
     border: none;
-    font-family: inherit;
+    color: #ffffff;
     font-size: 1rem;
-    font-weight: 500;
-    text-transform: uppercase;
     cursor: pointer;
-    transition: .5s;
 }
+.btn:hover { background: #d46a07; }
+.btn-big { padding: 1rem 3rem; }
 
-.btn:hover {
-    background: var(--secondary);
-}
-
-.btn-big {
-    padding: 16px 40px;
-}
-
-
+/* ===== Topbar dhe menyja ===== */
 .topbar {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    padding: 12px 48px;
-    background: var(--dark);
-    color: var(--text);
+    padding: 1rem 3rem;
+    background: #1C1E32;
 }
+.topbar a { margin: 0 .5rem; color: #8486A0; }
 
-.topbar a {
-    color: var(--text);
-}
-
-.topbar a:hover {
-    color: var(--primary);
-}
-
-.topbar > div:last-child a {
-    margin-left: 20px;
-}
-
-/* ===== NAVBAR ===== */
 .nav-bar {
-    background: linear-gradient(var(--dark) 50%, #fff 50%);
-    padding: 0 48px;
+    padding: 0 3rem;
+    background: linear-gradient(#1C1E32 50%, #ffffff 50%);
 }
-
 .navbar {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    padding: 0 48px;
-    background: var(--secondary);
+    padding: 0 1rem 0 3rem;
+    background: #2B2E4A;
 }
-
-.navbar h1 {
-    margin: 0;
-    font-size: 2rem;
-    color: var(--primary);
-}
-
-.menu {
-    display: flex;
-    flex-wrap: wrap;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
+.navbar h1 { margin: 0; color: #F77D0A; }
+.menu { display: flex; flex-wrap: wrap; }
 .menu a {
     display: block;
-    padding: 30px 15px;
-    font-size: 16px;
+    padding: 30px 12px;
     font-weight: 500;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: var(--light);
+    color: #F4F5F8;
 }
+.menu a:hover, .menu a.active { color: #F77D0A; }
 
-.menu a:hover,
-.menu a.active {
-    color: var(--primary);
-}
-
-/* ===== PAGE HEADER (about) ===== */
-.page-header {
-    height: 400px;
-    margin-bottom: 30px;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    color: #fff;
-    background: linear-gradient(rgba(28, 30, 50, .9), rgba(28, 30, 50, .9)), url(img/bg-banner.jpg);
-    background-attachment: fixed;
+/* ===== Faqja e brendshme: titulli sipër ===== */
+.page-header, .offer {
+    background: linear-gradient(rgba(28, 30, 50, .9), rgba(28, 30, 50, .9)), url(../img/bg-banner.jpg);
     background-size: cover;
 }
-
-.page-header h1 {
-    font-size: 4rem;
-    color: #fff;
-}
-
-.page-header p {
-    margin: 0;
-    text-transform: uppercase;
-}
-
-.page-header a {
-    color: #fff;
-}
-
-/* ===== HERO (index) ===== */
-.hero {
-    min-height: 600px;
-    padding: 60px 15px;
+.page-header {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    height: 400px;
+    margin: 50px 0 90px 0;
+}
+.page-header h1 { font-size: 4.5rem; color: #ffffff; }
+.page-header p { color: #8486A0; text-transform: uppercase; }
+.page-header a { color: #ffffff; }
+
+/* ===== Hero ===== */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 600px;
+    margin: 50px 0 90px 0;
+    padding: 0 15px;
     text-align: center;
-    color: #fff;
-    background: linear-gradient(rgba(28, 30, 50, .7), rgba(28, 30, 50, .7)), url(img/carousel-1.jpg);
+    background: linear-gradient(rgba(28, 30, 50, .7), rgba(28, 30, 50, .7)), url(../img/carousel-1.jpg);
     background-size: cover;
     background-position: center;
 }
+.hero h4, .hero h1 { color: #ffffff; }
+.hero h1 { max-width: 900px; font-size: 6rem; }
 
-.hero h4 {
-    color: #fff;
-    font-size: 1.5rem;
+/* ===== Seksionet ===== */
+section { padding: 3rem 0; }
+.number { margin: 0; font-family: "Oswald", sans-serif; font-size: 6rem; font-weight: 700; text-align: center; color: #F77D0A; }
+.title { margin-bottom: 3rem; font-size: 3.5rem; text-align: center; }
+.title span { color: #F77D0A; }
+.center { max-width: 900px; margin: 0 auto 2rem auto; text-align: center; }
+.center img { width: 75%; }
+
+/* ===== Kutitë (about) ===== */
+.features { display: flex; flex-wrap: wrap; gap: 30px; }
+.feature {
+    flex: 1 1 300px;
+    display: flex;
+    align-items: center;
+    height: 150px;
+    padding: 1.5rem;
+    background: #F4F5F8;
 }
-
-.hero h1 {
-    color: #fff;
-    font-size: 4rem;
-    margin-bottom: 30px;
-}
-
-.number {
-    margin: 0;
-    text-align: center;
-    font-family: 'Oswald', sans-serif;
-    font-size: 6rem;
-    font-weight: 700;
-    line-height: 1;
-    color: var(--primary);
-}
-
-.title {
-    margin-bottom: 40px;
-    text-align: center;
+.feature span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 100px;
+    height: 100px;
+    margin: 0 1.5rem 0 -1.5rem;
+    background: #F77D0A;
     font-size: 2.5rem;
 }
+.feature h4 { margin: 0; }
+.feature.dark { background: #2B2E4A; }
+.feature.dark h4 { color: #F4F5F8; }
 
-.title span {
-    color: var(--primary);
-}
+/* ===== Oferta dhe banner-at ===== */
+.offer { padding: 3rem 1.5rem; text-align: center; }
+.offer h1 { color: #F4F5F8; }
+.offer .big { font-size: 6rem; color: #F77D0A; }
 
-.center {
-    max-width: 900px;
-    margin: 0 auto 40px;
-    text-align: center;
-}
-
-.center img {
-    margin-bottom: 20px;
-}
-
-.features {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-}
-
-.feature {
+.promo { display: flex; flex-wrap: wrap; }
+.promo div {
+    flex: 1 1 400px;
     display: flex;
     align-items: center;
-    gap: 16px;
-    padding: 24px;
-    background: var(--light);
+    justify-content: space-between;
+    height: 350px;
+    padding: 0 3rem;
+    background: #1C1E32;
 }
+.promo div:first-child { background: #2B2E4A; }
+.promo img { width: 50%; }
+.promo h3 { color: #F4F5F8; }
 
-.feature span {
-    flex-shrink: 0;
-    width: 60px;
-    height: 60px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.8rem;
-    background: var(--primary);
-}
-
-.feature h4 {
-    margin: 0;
-}
-
-.feature.dark {
-    background: var(--secondary);
-}
-
-.feature.dark h4 {
-    color: var(--light);
-}
-
-
-.offer {
-    padding: 80px 15px;
-    text-align: center;
-    color: #fff;
-    background: linear-gradient(rgba(28, 30, 50, .9), rgba(28, 30, 50, .9)), url(img/bg-banner.jpg);
-    background-attachment: fixed;
-    background-size: cover;
-}
-
-.offer h1 {
-    color: #fff;
-    margin-bottom: 20px;
-}
-
-.offer h1.big {
-    font-size: 6rem;
-    color: var(--primary);
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 24px;
-}
-
-.card,
-.team-item {
+/* ===== Kartat (makinat dhe ekipi) ===== */
+.cards { display: flex; flex-wrap: wrap; gap: 30px; }
+.card, .team-item {
+    flex: 1 1 30%;
     padding: 30px;
     text-align: center;
-    background: var(--light);
-    transition: .5s;
+    background: #F4F5F8;
 }
+.team-item { flex-basis: 20%; padding-bottom: 0; }
+.card:hover, .team-item:hover { background: #2B2E4A; }
+.card:hover h4, .team-item:hover h4 { color: #F4F5F8; }
+.card img, .team-item img { width: 100%; }
+.specs { display: flex; justify-content: center; }
+.specs span { padding: 0 .75rem; }
+.specs span:nth-child(2) { border-left: 1px solid #dee2e6; border-right: 1px solid #dee2e6; }
 
-.card:hover,
-.team-item:hover {
-    background: var(--secondary);
-}
+/* ===== Slider i komenteve ===== */
+.slider { max-width: 600px; margin: 0 auto; text-align: center; }
+.slide { padding: 2rem; background: #F4F5F8; }
+.slide img { width: 80px; height: 80px; }
+.slider-buttons { margin-top: 1.5rem; }
 
-.card:hover h4,
-.team-item:hover h4 {
-    color: var(--light);
-}
+/* ===== Shërbimi ===== */
+.service { padding: 2rem 1.5rem; background: #F4F5F8; }
+.service:hover { background: #2B2E4A; }
+.service:hover h4 { color: #F4F5F8; }
+.service span { display: inline-block; padding: 1rem; margin-bottom: 1rem; background: #F77D0A; font-size: 2.5rem; }
 
-.card h4,
-.team-item h4 {
-    transition: .5s;
-}
-
-.card img,
-.team-item img {
+/* ===== Formularët ===== */
+input, select, textarea {
+    display: block;
     width: 100%;
-    margin-bottom: 20px;
-}
-
-.specs {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    margin: 0 0 20px;
-    font-size: .9rem;
-}
-
-.team-item p {
-    margin: 0;
-}
-
-
-.promo {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-}
-
-.promo > div {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    padding: 24px;
-    background: var(--light);
-}
-
-.promo > div:last-child {
-    background: var(--secondary);
-}
-
-.promo > div:last-child h3 {
-    color: #fff;
-}
-
-.promo img {
-    width: 45%;
-    flex-shrink: 0;
-}
-
-.promo article {
-    flex: 1;
-    text-align: center;
-}
-
-.promo h3 {
-    margin-bottom: 15px;
-}
-
-
-.slider {
-    max-width: 700px;
-    margin: 0 auto;
-    text-align: center;
-}
-
-.slide {
-    padding: 40px;
-    background: var(--light);
-}
-
-.slide img {
-    width: 80px;
-    height: 80px;
-    margin-bottom: 15px;
-}
-
-.slide h4 {
-    margin-bottom: 0;
-}
-
-.slide #job {
-    color: var(--primary);
-    margin: 0 0 15px;
-}
-
-.slider-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin-top: 20px;
-}
-
-.form-box {
-    max-width: 800px;
-    margin: 0 auto;
-    text-align: center;
-}
-
-.form-box .row {
-    display: flex;
-    gap: 16px;
-}
-
-.form-box .row > div {
-    flex: 1;
-}
-
-.form-box input,
-.form-box textarea {
-    width: 100%;
-    margin-bottom: 16px;
-    padding: 14px 16px;
-    border: 1px solid #ddd;
+    margin-bottom: 1rem;
+    padding: 0 1.5rem;
+    border: 1px solid #ced4da;
     font-family: inherit;
     font-size: 1rem;
 }
+input, select { height: 50px; }
+textarea { padding: .75rem 1.5rem; }
+input:focus, select:focus, textarea:focus { border-color: #F77D0A; }
+label { display: block; margin-bottom: .5rem; }
 
-.form-box input:focus,
-.form-box textarea:focus {
-    outline: none;
-    border-color: var(--primary);
+.form-box { max-width: 700px; padding: 30px; background: #F4F5F8; }
+.row { display: flex; gap: 30px; }
+.row > div { flex: 1; }
+
+.booking { display: flex; flex-wrap: wrap; gap: 30px; }
+.booking form { flex: 2 1 500px; }
+.booking aside { flex: 1 1 280px; align-self: flex-start; padding: 3rem; background: #2B2E4A; }
+.booking aside h2 { color: #F77D0A; }
+.booking aside p { color: #ffffff; }
+.booking aside .btn { width: 100%; padding: 1rem; }
+
+/* ===== Logot dhe footer ===== */
+.vendors { display: flex; gap: 30px; }
+.vendors div { flex: 1; padding: 1.5rem; background: #F4F5F8; }
+
+footer { margin-top: 90px; background: #2B2E4A; }
+.footer-top { display: flex; flex-wrap: wrap; gap: 30px; padding: 3rem; }
+.footer-top div { flex: 1 1 300px; }
+footer h4 { color: #F4F5F8; }
+.gallery { display: flex; flex-wrap: wrap; gap: 8px; }
+.gallery img { width: 32%; }
+.copyright { padding: 1.5rem 15px; text-align: center; background: #1C1E32; }
+.copyright p { margin: 0 0 .5rem 0; }
+
+/* ===== Responsive ===== */
+@media (max-width: 991px) {
+    .topbar { display: none; }
+    .nav-bar { padding: 0; }
+    .navbar { padding: 1rem; }
+    .team-item, .card { flex-basis: 45%; }
+    .page-header { height: 300px; }
 }
-
-.vendors {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 20px;
-    align-items: center;
-}
-
-.vendors img {
-    width: 100%;
-    opacity: .7;
-    transition: .3s;
-}
-
-.vendors img:hover {
-    opacity: 1;
-}
-
-
-footer {
-    background: var(--dark);
-    color: var(--text);
-}
-
-.footer-top {
-    max-width: 1140px;
-    margin: 0 auto;
-    padding: 60px 15px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-}
-
-.footer-top h4 {
-    color: #fff;
-    margin-bottom: 20px;
-}
-
-.footer-top p {
-    margin: 0 0 10px;
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 6px;
-}
-
-.gallery img {
-    width: 100%;
-    display: block;
-}
-
-.copyright {
-    padding: 20px 15px;
-    text-align: center;
-    background: #14152A;
-}
-
-.copyright p {
-    margin: 0;
-}
-
-.copyright a {
-    color: var(--primary);
-}
-
-
-@media (max-width: 991.98px) {
-    .topbar {
-        display: none;
-    }
-
-    .nav-bar {
-        padding: 0;
-        background: var(--secondary);
-    }
-
-    .navbar {
-        padding: 10px 20px;
-    }
-
-    .menu a {
-        padding: 10px 15px;
-    }
-
-    .page-header {
-        height: 300px;
-    }
-
-    .features,
-    .promo,
-    .footer-top {
-        grid-template-columns: 1fr;
-    }
-
-    .hero h1 {
-        font-size: 2.5rem;
-    }
-}
-
-@media (max-width: 576px) {
-    .page-header h1 {
-        font-size: 2.5rem;
-    }
-
-    .number {
-        font-size: 4rem;
-    }
-
-    .offer h1.big {
-        font-size: 4rem;
-    }
-
-    .form-box .row {
-        flex-direction: column;
-        gap: 0;
-    }
-
-    .promo > div {
-        flex-direction: column;
-    }
-
-    .promo img {
-        width: 100%;
-    }
+@media (max-width: 767px) {
+    .number, .offer .big, .hero h1 { font-size: 3rem; }
+    .title, .page-header h1 { font-size: 2.5rem; }
+    .team-item, .card { flex-basis: 100%; }
+    .row { flex-direction: column; gap: 0; }
+    .promo img { display: none; }
+    .vendors div:nth-child(n+4) { display: none; }
 }
